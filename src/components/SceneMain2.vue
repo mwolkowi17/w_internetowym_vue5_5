@@ -13,7 +13,8 @@ defineOptions({
 const emit = defineEmits(['koniec-etap2', 'przegrana2', 'koniec-etap2-focus', 'przegrana2-focus'])
 
 const props = defineProps({
-    ifButtonOnFocusMain2: Boolean
+    ifButtonOnFocusMain2: Boolean,
+    starsNumber: Number
 })
 
 
@@ -51,7 +52,7 @@ const krok_gracz1_na_planszy = ref(0);
 const pozycje_pionka_gracza1 = new PawnMaps().pionek_gracza1;
 
 //początkowa ilość "szans"
-const ilosc_szans = ref(4);
+const ilosc_szans = ref(props.starsNumber);
 
 //widoczność przycisku Rzuć kostką
 const if_rzuc_kostka = ref(true)

@@ -294,7 +294,7 @@ onMounted(async () => {
                 @jeszcze-raz-focus="graj_jeszcze_raz_po_scenie1_focus" @koniec-gry="koniec_gry"
                 :ifButtonOnFocus="ifInFocusGlobal" />
             <SceneMain2 v-if="if_main2" @koniec-etap2="koniec_etapu1" @koniec-etap2-focus="koniec_etapu1_focus"
-                @przegrana2="loose" @przegrana2-focus="loose_focus" :ifButtonOnFocusMain2="ifMain2FocusOn" />
+                @przegrana2="loose" @przegrana2-focus="loose_focus" :ifButtonOnFocusMain2="ifMain2FocusOn" :starsNumber="4" />
             <SceneWin v-if="if_win" @jeszcze-raz="graj_jeszcze_raz" @koniec-gry="koniec_gry"
                 @jeszcze-raz-focus="graj_jeszcze_raz_focus" @koniec-gry-focus=""
                 :ifButtonOnFocusSceneWin="ifWinFocusOn" />
